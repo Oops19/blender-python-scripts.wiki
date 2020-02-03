@@ -1,0 +1,2 @@
+The default layout is "Default". Select "Scripting" to test commands and to edit scripts.
+For a better experience a remote debugger like https://github.com/AlansCodeLog/blender-debugger-for-vscode is recommended.
